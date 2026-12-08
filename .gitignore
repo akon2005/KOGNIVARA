@@ -1,0 +1,42 @@
+# Environments & Secrets
+.env
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local Databases & Storage
+*.db
+*.sqlite
+*.sqlite3
+backend/storage/
+backend/reports/
+storage/
+*.log
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/tsconfig.*.tsbuildinfo
+frontend/test-results/
+frontend/playwright-report/
+playwright-report/
+test-results/
+
+# OS / IDE / Agent Tool Metadata
+.DS_Store
+Thumbs.db
+.claude/
+.cursor/
+.vibecheck/
+workflows/
+CLAUDE.md
+.github/copilot-instructions.md

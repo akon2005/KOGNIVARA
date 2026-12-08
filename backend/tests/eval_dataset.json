@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q01",
+    "question": "How many days of paid annual leave do full-time employees accrue per year?",
+    "expected_document_titles": ["Employee Leave Policy"],
+    "expected_keywords": ["20 days", "annual leave"],
+    "expected_abstain": false,
+    "category": "answerable_factual"
+  },
+  {
+    "id": "q02",
+    "question": "What is the carry-forward limit for unused annual leave into Q1?",
+    "expected_document_titles": ["Employee Leave Policy"],
+    "expected_keywords": ["10 days", "carried forward"],
+    "expected_abstain": false,
+    "category": "answerable_factual"
+  },
+  {
+    "id": "q03",
+    "question": "Within how many hours must suspected security incidents be reported in version 2 of the Information Security Policy?",
+    "expected_document_titles": ["Information Security Policy"],
+    "expected_keywords": ["4 hours", "CISO"],
+    "expected_abstain": false,
+    "category": "answerable_policy"
+  },
+  {
+    "id": "q04",
+    "question": "What encryption standards are mandated for restricted datasets and data in transit?",
+    "expected_document_titles": ["Information Security Policy"],
+    "expected_keywords": ["AES-256", "TLS 1.3"],
+    "expected_abstain": false,
+    "category": "answerable_policy"
+  },
+  {
+    "id": "q05",
+    "question": "What is the triage timeline for Severity-1 incidents in the IT Incident Response Procedure?",
+    "expected_document_titles": ["IT Incident Response Procedure"],
+    "expected_keywords": ["15 minutes", "Incident Commander"],
+    "expected_abstain": false,
+    "category": "answerable_procedural"
+  },
+  {
+    "id": "q06",
+    "question": "How long must audit logs and financial procurement records be retained?",
+    "expected_document_titles": ["Data Protection Policy"],
+    "expected_keywords": ["365 days", "7 years"],
+    "expected_abstain": false,
+    "category": "answerable_compliance"
+  },
+  {
+    "id": "q07",
+    "question": "What were the Q1 uptime SLA and Q2 incident MTTR reported in the Annual Operations Report?",
+    "expected_document_titles": ["Annual Operations Report 2026"],
+    "expected_keywords": ["99.94%", "3.2 hours"],
+    "expected_abstain": false,
+    "category": "answerable_tabular"
+  },
+  {
+    "id": "q08",
+    "question": "What approval is required for procurement spending above $50,000?",
+    "expected_document_titles": ["Finance Confidential Procurement Controls"],
+    "expected_keywords": ["CFO", "Audit Committee"],
+    "expected_abstain": false,
+    "category": "answerable_restricted"
+  },
+  {
+    "id": "q09",
+    "question": "What are the 4 lifecycle stages in R&D Project Management Guidelines?",
+    "expected_document_titles": ["Project Management Guidelines"],
+    "expected_keywords": ["Discovery", "Architecture Design", "Evaluation"],
+    "expected_abstain": false,
+    "category": "answerable_guidelines"
+  },
+  {
+    "id": "q10",
+    "question": "What is the documented database disaster recovery failover RTO target?",
+    "expected_document_titles": [],
+    "expected_keywords": [],
+    "expected_abstain": true,
+    "category": "unanswerable_gap"
+  },
+  {
+    "id": "q11",
+    "question": "What is the corporate cryptocurrency treasury investment policy?",
+    "expected_document_titles": [],
+    "expected_keywords": [],
+    "expected_abstain": true,
+    "category": "unanswerable_gap"
+  },
+  {
+    "id": "q12",
+    "question": "What is the international diplomatic travel per-diem schedule for Antarctica?",
+    "expected_document_titles": [],
+    "expected_keywords": [],
+    "expected_abstain": true,
+    "category": "unanswerable_gap"
+  },
+  {
+    "id": "q13",
+    "question": "Compare the security incident reporting hours across Information Security Policy and IT Incident Response Procedure.",
+    "expected_document_titles": ["Information Security Policy", "IT Incident Response Procedure"],
+    "expected_keywords": ["4 hours", "15 minutes"],
+    "expected_abstain": false,
+    "category": "multi_document_comparison"
+  },
+  {
+    "id": "q14",
+    "question": "How do Data Protection retention rules relate to procurement audit record keeping?",
+    "expected_document_titles": ["Data Protection Policy", "Finance Confidential Procurement Controls"],
+    "expected_keywords": ["7 years", "audit"],
+    "expected_abstain": false,
+    "category": "cross_department_multi_hop"
+  },
+  {
+    "id": "q15",
+    "question": "Which policy governs paid annual leave carry-forward and what are the security MFA controls for remote HR systems?",
+    "expected_document_titles": ["Employee Leave Policy", "Information Security Policy"],
+    "expected_keywords": ["10 days", "MFA"],
+    "expected_abstain": false,
+    "category": "decomposed_multi_part"
+  }
+]
